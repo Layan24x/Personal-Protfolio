@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a Computer Engineering student.">
+    <title>My Portfolio | Computer Engineering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#home" class="logo">&lt;LY/&gt;</a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">COMPUTER ENGINEERING • ROBOTICS • EMBEDDED SYSTEMS</p>
+                <h1>Hello, I'm <span>Layan</span>.</h1>
+                <h2>I build things with code, electronics & robotics.</h2>
+                <p class="hero-description">
+                    A Computer Engineering student interested in embedded systems,
+                    Arduino, ESP32, robotics, and practical technology projects.
+                </p>
+                <div class="buttons">
+                    <a class="btn primary" href="#projects">View My Projects</a>
+                    <a class="btn secondary" href="#contact">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="terminal">
+                    <div class="terminal-top">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <pre><code><span class="pink">const</span> developer = {
+  name: <span class="green">"Layan"</span>,
+  major: <span class="green">"Computer Engineering"</span>,
+  focus: [
+    <span class="green">"Robotics"</span>,
+    <span class="green">"ESP32"</span>,
+    <span class="green">"Embedded Systems"</span>
+  ],
+  status: <span class="green">"Building & Learning"</span>
+};</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">01 — ABOUT</p>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div>
+                    <p class="large-text">
+                        I am a Computer Engineering student who enjoys turning ideas
+                        into working hardware and software.
+                    </p>
+                    <p>
+                        My interests include microcontrollers, electronics, robotics,
+                        web interfaces, and automation. I enjoy hands-on projects
+                        where programming and hardware work together to solve a problem.
+                    </p>
+                </div>
+                <div class="info-card">
+                    <div class="info-item"><span>Major</span><strong>Computer Engineering</strong></div>
+                    <div class="info-item"><span>Interests</span><strong>Robotics & Embedded Systems</strong></div>
+                    <div class="info-item"><span>Tools</span><strong>Arduino • ESP32 • Wokwi</strong></div>
+                    <div class="info-item"><span>Goal</span><strong>Build useful technology</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section alt">
+            <div class="section-heading">
+                <p class="eyebrow">02 — SKILLS</p>
+                <h2>What I Work With</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card"><span class="skill-icon">&lt;/&gt;</span><h3>HTML & CSS</h3><p>Clean and responsive web interfaces.</p></div>
+                <div class="skill-card"><span class="skill-icon">C+</span><h3>C / C++</h3><p>Programming for embedded and hardware projects.</p></div>
+                <div class="skill-card"><span class="skill-icon">⚡</span><h3>Arduino</h3><p>Microcontrollers, sensors, motors and automation.</p></div>
+                <div class="skill-card"><span class="skill-icon">ESP</span><h3>ESP32</h3><p>Wi-Fi connected embedded applications.</p></div>
+                <div class="skill-card"><span class="skill-icon">🤖</span><h3>Robotics</h3><p>Servo motors, motion systems and robot prototypes.</p></div>
+                <div class="skill-card"><span class="skill-icon">◈</span><h3>Prototyping</h3><p>Wokwi, Tinkercad and electronics prototyping.</p></div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">03 — PROJECTS</p>
+                <h2>Featured Projects</h2>
+                <p>Selected hands-on projects combining programming, electronics and control systems.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-tag">ROBOTICS</div>
+                    <h3>RoboDog — Quadruped Robot</h3>
+                    <p>A four-legged robot using an ESP32 and four servo motors. The project focuses on servo calibration, movement sequences and diagonal walking.</p>
+                    <div class="tech">ESP32 · SG90 · MQTT · Robotics</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-tag">SERVO CONTROL</div>
+                    <h3>Four Servo Motors</h3>
+                    <p>A control project that demonstrates sequential movement of four servo motors and provides a foundation for robotic motion systems.</p>
+                    <div class="tech">Arduino · Servo · C++</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-tag">SENSORS</div>
+                    <h3>Servo + Ultrasonic Sensor</h3>
+                    <p>An interactive system that combines an HC-SR04 ultrasonic sensor with a servo motor to respond to measured distance.</p>
+                    <div class="tech">Arduino · HC-SR04 · Servo</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">04</div>
+                    <div class="project-tag">MOTOR CONTROL</div>
+                    <h3>DC Motor Control</h3>
+                    <p>A motor-control project using Arduino and dual L293D motor drivers to control DC motors in a practical embedded system.</p>
+                    <div class="tech">Arduino · L293D · DC Motors</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">05</div>
+                    <div class="project-tag">IOT / WEB</div>
+                    <h3>ESP32 Web-Based Servo Control</h3>
+                    <p>A web interface hosted by an ESP32 with Open and Close controls for a servo, plus LED status indicators.</p>
+                    <div class="tech">ESP32 · HTML · Servo · Wi-Fi</div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="contact-box">
+                <p class="eyebrow">04 — CONTACT</p>
+                <h2>Let's build something interesting.</h2>
+                <p>I'm always interested in learning, experimenting and creating new technology projects.</p>
+                <a class="btn primary" href="mailto:layan5742@gmail.com">Email Me</a>
+                <a class="github-link" href="https://github.com/Layan24x" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Layan. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
