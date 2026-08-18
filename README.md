@@ -1,4 +1,4 @@
-# Layan — Personal Portfolio
+# Personal Portfolio
 
 A simple, modern and responsive personal portfolio website created as a GitHub assignment.
 
@@ -47,16 +47,3 @@ No build tools or installation are required.
 7. Save the settings.
 8. GitHub will provide the public website URL.
 
-## Customization
-
-Before submitting, replace:
-
-- `Layan` with your preferred display name if needed.
-- `your.email@example.com` with your email.
-- `https://github.com/` with your personal GitHub profile.
-- Project descriptions/details if you want to add more information.
-- Any project images you want to include.
-
-## Author
-
-Layan — Computer Engineering Student
